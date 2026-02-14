@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Mulish&family=PT+Serif:ital@1&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0px;
+        padding: 0px;
+        font-family: 'PT Serif', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+
+
+    .left {
+        display: inline-block;
+        position: absolute;
+    }
+
+    .left img {
+        margin-top: 527px;
+        margin-left: 4px;
+        width: 150px;
+        filter: invert(100%);
+    }
+
+    .mid {
+        display: block;
+        height: 70px;
+        padding-top: 15px;
+        
+    }
+
+    .right {
+        position: absolute;
+        right: 34px;
+        top: 20px;
+        display: inline-block;
+        margin-top: 600px;
+    }
+
+    .navbar {
+        display: inline-block;
+    }
+
+    .navbar li {
+        display: inline-block;
+        font-size: 22px;
+    }
+
+    .navbar li a {
+        color: rgb(57, 52, 41);
+        text-decoration: none;
+        padding: 12px 21px;
+    }
+
+    .navbar li a:hover,
+    .navbar li a.active {
+        text-decoration: none;
+        color: grey;
+    }
+
+
+
+    #pname {
+        font-size: 30px;
+        padding-left: 20px;
+        color: rgb(57, 52, 41);
+        text-decoration: none;
+        font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .hname,
+    .navelement {
+        display: inline-block;
+    }
+
+    .navelement {
+        margin-left: 800px;
+    }
+
+    body {
+        background-image: url('/assets/demo2.jpg');
+        background-repeat: no-repeat;
+        height: 100vh;
+        background-size: cover;
+    }
+
+    input::placeholder {
+        color: black;
+
+    }
+
+  
+
+    input {
+        width: 350px;
+        height: 40px;
+        margin-bottom: 15px;
+        border: 3px solid rgb(124, 115, 92);
+        padding: 10px;
+        border-radius: 8px;
+       
+
+    }
+
+  
+
+    
+
+    #log {
+        border: 2px solid wheat;
+        border-radius: 10px;
+        background-color: wheat;
+
+    }
+
+    #logi {
+        color: black;
+    }
+    .right{
+        background-color: rgb(57, 52, 41);
+        height: 40px;
+        width: 110px;
+        text-align: center;
+        border: 2px solid rgb(31, 28, 22);
+        border-radius: 30px;
+        padding: 8px;
+
+    }
+    .right a{
+        color: rgb(238, 199, 126);
+        text-decoration: none;
+    }
+    .right a:hover{
+       color: grey;
+    }
+    main {
+    padding: 50px 0;
+    text-align: center;
+   
+}
+
+h1 {
+    margin:auto;
+    margin-top:100px;
+    font-size: 3.2em;
+
+    color: rgb(57, 52, 41);
+    font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.feature-box {
+    background-color: rgb(97, 85, 58);
+    color: white;
+    padding: 20px 20px;
+    padding-top:40px;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+    box-shadow: 0 4px 8px rgb(239, 193, 96);  /* Added shadow */
+    transition: box-shadow 0.3s ease;
+    margin-top: 120px;
+}
+
+.feature-box:hover {
+    box-shadow: 0 8px 16px rgb(57, 45, 21);  /* Shadow on hover */
+}
+
+.feature-box p {
+    margin: 0;
+    font-size: 1.3em;
+}
+</style>
+
+<body class="bgimage">
+    <header class="header">
+        
+        <div class="mid">
+            <div class="hname">
+                <ul class="name">
+                    <li id="pname">Beauty Connector</li>
+                </ul>
+            </div>
+            <div class="navelement">
+                <ul class="navbar">
+                    <li><a href="/">Home</a></li>                 
+                    <li><a href="/login">Login</a></li>
+                    <li><a href="/register">SignUp</a></li>
+                    
+                </ul>
+            </div>
+        </div>
+        <main>
+            <h1>Welcome to Our BeautyConnector</h1>
+            <div class="features">
+                <div class="feature-box">
+                    <p>Select your favourite salon in your location</p>
+                </div>
+                <div class="feature-box">
+                    <p>Check the prices for any services of salon</p>
+                </div>
+                <div class="feature-box">
+                    <p>Take an appointment from your Home</p>
+                </div>
+                <div class="feature-box">
+                    <p><span>Compare</span> the prices of any salons</p>
+                </div>
+            </div>
+        </main>
+    </header>
+ 
+
+
+</body>
+
+</html>

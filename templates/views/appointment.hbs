@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Mulish&family=PT+Serif:ital@1&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0px;
+        padding: 0px;
+        font-family: 'PT Serif', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+
+
+    .left {
+        display: inline-block;
+        position: absolute;
+    }
+
+    .left img {
+        margin-top: 527px;
+        margin-left: 4px;
+        width: 150px;
+        filter: invert(100%);
+    }
+
+    .mid {
+        display: block;
+        height: 70px;
+        padding-top: 15px;
+        background-color: rgb(57, 52, 41);
+    }
+
+    .right {
+        position: absolute;
+        right: 34px;
+        top: 20px;
+        display: inline-block;
+        margin-top: 600px;
+    }
+
+    .navbar {
+        display: inline-block;
+    }
+
+    .navbar li {
+        display: inline-block;
+        font-size: 22px;
+    }
+
+    .navbar li a {
+        color: wheat;
+        text-decoration: none;
+        padding: 12px 21px;
+    }
+
+    .navbar li a:hover,
+    .navbar li a.active {
+        text-decoration: none;
+        color: grey;
+    }
+
+
+
+    #pname {
+        font-size: 30px;
+        padding-left: 20px;
+        color: wheat;
+        text-decoration: none;
+        font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .hname,
+    .navelement {
+        display: inline-block;
+    }
+
+    .navelement {
+        margin-left: 420px;
+    }
+
+    body {
+        background-image: url('/assets/bgbeautyparlour.png');
+        background-repeat: no-repeat;
+        height: 100vh;
+        background-size: cover;
+    }
+
+    input::placeholder {
+        color: black;
+
+    }
+
+    h1 {
+        color: rgb(57, 52, 41);
+        font-size: 42px;
+        font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+
+    }
+
+    input, select {
+        width: 350px;
+        height: 40px;
+        margin-bottom: 15px;
+        border: 3px solid rgb(124, 115, 92);
+        padding: 10px;
+        border-radius: 8px;
+       
+
+    }
+
+    .container {
+        /* border: 2px solid black;        */
+        margin: 30px 650px 400px 150px;
+        padding: 50px 60px 50px 60px;
+    }
+
+    .formbox {
+        /*  border: 2px solid black;*/
+        margin-top: 30px;
+        padding-left: 70px;
+        padding-right: 20px;
+    }
+
+    button {
+        width: 120px;
+        height: 30px;
+        color: white;
+        background-color: rgb(69, 64, 51);
+        border: 2px solid rgb(70, 64, 52);
+        border-radius: 8px;
+
+    }
+
+    #submitbtn {
+
+        /*   border: 2px solid black;    */
+        padding-left: 90px;
+    }
+
+    #log {
+        border: 2px solid wheat;
+        border-radius: 10px;
+        background-color: wheat;
+
+    }
+
+    #logi {
+        color: black;
+    }
+    .right{
+        background-color: rgb(57, 52, 41);
+        height: 40px;
+        width: 110px;
+        text-align: center;
+        border: 2px solid rgb(57, 52, 41);
+        border-radius: 30px;
+        padding: 8px;
+
+    }
+    .right a{
+        color: wheat;
+        text-decoration: none;
+    }
+    .right a:hover{
+       color: grey;
+    }
+</style>
+
+<body class="bgimage">
+    <header class="header">
+        <div class="left">
+            <img src="https://i.pinimg.com/236x/c5/21/8b/c5218b92c1887824b881f35457221c92.jpg">
+        </div>
+        <div class="mid">
+            <div class="hname">
+                <ul class="name">
+                    <li id="pname">Beauty Connector</li>
+                </ul>
+            </div>
+            <div class="navelement">
+                <ul class="navbar">
+                    <li><a href="/">Home</a></li>
+                    <li id="log"><a href="/appointment" id="logi">Book now</a></li>
+                    <li><a href="/services">Services</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/logout">Logout</a></li>
+                     <li><a href="/addsalon">Add Salon</a></li>
+                  
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Take An Appointment</h1>
+        <div class="formbox">
+            <form method="POST">
+                 <div class="formgroup">
+                    <select name="salon" id="salon" required>
+                        <option value="">Select Salon</option>
+                    </select>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="name" id="name" placeholder="Enter Your Name" required>
+                </div>
+                <div class="formgroup">
+                    <input type="email" name="email" id="email" placeholder="Enter E-mail id" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="contact" id="contact" placeholder="Enter Your Contact Number" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="services" id="services" placeholder="Enter the Services you want" required>
+                </div>
+                <div class="formgroup">
+                    <input type="date" name="date" id="date" placeholder="Enter the Date" required>
+                </div>
+                <div class="formgroup">
+                    <input type="time" name="time" id="name" placeholder="Enter the Preferable Time" required>
+                </div>
+               
+                <div class="formgroup" id="submitbtn">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="right">
+        <a href="/contact">Contact Us</a>
+    </div>
+
+     <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const salonSelect = document.getElementById('salon');
+            const response = await fetch('/salons');
+            const salons = await response.json();
+
+            salons.forEach(salon => {
+                const option = document.createElement('option');
+                option.value = salon._id; // Use salon ID or any unique identifier
+                option.textContent = `${salon.name}, ${salon.city}`;
+                salonSelect.appendChild(option);
+            });
+
+            // Preselect a salon if coming from selectsalon.hbs
+            const selectedSalon = new URLSearchParams(window.location.search).get('salon');
+            if (selectedSalon) {
+                salonSelect.value = selectedSalon;
+            }
+        });
+    </script>
+</body>
+
+</html>

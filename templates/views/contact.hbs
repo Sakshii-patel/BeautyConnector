@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Mulish&family=PT+Serif:ital@1&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0px;
+        padding: 0px;
+        font-family: 'PT Serif', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    body {
+
+        background: url('/assets/k5.jpg');
+        background-repeat: no-repeat;
+        height: 100vh;
+        background-size: cover;
+
+    }
+
+    .left {
+        display: inline-block;
+        position: absolute;
+    }
+
+    .left img {
+        margin-top: 527px;
+        margin-left: 4px;
+        width: 150px;
+        filter: invert(100%);
+    }
+
+    .mid {
+        display: block;
+        height: 70px;
+        padding-top: 15px;
+        background-color: rgb(57, 52, 41);
+    }
+
+    .right {
+        position: absolute;
+        right: 34px;
+        top: 20px;
+        display: inline-block;
+        margin-top: 600px;
+    }
+
+    .navbar {
+        display: inline-block;
+    }
+
+    .navbar li {
+        display: inline-block;
+        font-size: 22px;
+    }
+
+    .navbar li a {
+        color: wheat;
+        text-decoration: none;
+        padding: 12px 21px;
+    }
+
+    .navbar li a:hover,
+    .navbar li a.active {
+        text-decoration: none;
+        color: grey;
+    }
+
+    #pname {
+        font-size: 30px;
+        padding-left: 20px;
+        color: wheat;
+        text-decoration: none;
+        font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .hname,
+    .navelement {
+        display: inline-block;
+    }
+
+    .navelement {
+        margin-left: 420px;
+    }
+
+
+   
+    
+   
+   input {
+        width: 350px;
+        height: 40px;
+        margin-bottom: 10px;
+        border: 3px solid rgb(124, 115, 92);
+        padding: 10px;
+        border-radius: 8px;
+       
+       
+
+    }
+    textarea{
+        border: 3px solid rgb(124, 115, 92);
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+
+
+    }
+
+    .container {
+      /*  border: 2px solid black;        */
+        margin: 70px 650px 400px 100px;
+        padding: 50px 60px 50px 60px;
+    }
+
+    .formbox {
+       /*   border: 2px solid black;   */
+        margin-top: 30px;
+        padding-left: 160px;
+        padding-right: 20px;
+    }
+
+    button {
+        width: 120px;
+        height: 30px;
+        color: white;
+        background-color: rgb(69, 64, 51);
+        border: 2px solid rgb(70, 64, 52);
+        border-radius: 8px;
+
+    }
+
+    #submitbtn {
+
+        /*   border: 2px solid black;    */
+        padding-left: 120px;
+    }
+    h1 {
+        text-align: center;
+        font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 50px;
+        color: rgb(57, 52, 41);
+    }
+    
+    
+</style>
+
+<body>
+    <header class="header">
+        <div class="left">
+            <img src="https://i.pinimg.com/236x/c5/21/8b/c5218b92c1887824b881f35457221c92.jpg">
+        </div>
+        <div class="mid">
+            <div class="hname">
+                <ul class="name">
+                    <li id="pname">Beauty Connector</li>
+                </ul>
+            </div>
+            <div class="navelement">
+                <ul class="navbar">
+                    <li ><a href="/" >Home</a></li>
+                    <li><a href="/appointment">Book now</a></li>
+                    <li ><a href="/services" >Services</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/logout">Logout</a></li>
+                     <li><a href="/addsalon">Add Salon</a></li>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <h1>Contact Us</h1>
+        <div class="formbox">
+            <form action="/contact" method="post">
+                <div>
+                    <div class="form-group">
+                        <input type="text" name="name"  placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" cols="48" rows="7" placeholder="Message" required></textarea>
+                    </div>
+                    <div class="form-group" id="submitbtn">
+                        
+                        <button type="submit">Send message</button>
+                    </div>
+                </div>
+            </form>
+
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

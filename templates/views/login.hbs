@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Mulish&family=PT+Serif:ital@1&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+            padding: 0px;
+            font-family: 'PT Serif', serif, Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .bgimage {
+
+            height: 1000px;
+            background: url('/assets/loginimages.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+            background-position: center;
+
+        }
+
+        .left {
+            display: inline-block;
+            position: absolute;
+        }
+
+        .left img {
+            margin-top: 527px;
+            margin-left: 4px;
+            width: 150px;
+            filter: invert(100%);
+        }
+
+        .mid {
+            display: block;
+            height: 70px;
+            padding-top: 15px;
+            background-color: rgb(57, 52, 41);
+
+
+        }
+
+        .navbar {
+            display: inline-block;
+        }
+
+        .navbar li {
+            display: inline-block;
+            font-size: 22px;
+        }
+
+        .navbar li a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 21px;
+        }
+
+        .navbar li a:hover,
+        .navbar li a.active {
+            text-decoration: none;
+            color: grey;
+        }
+
+
+
+        .btn {
+            background-color: rgb(57, 52, 41);
+            color: white;
+            padding: 4px 4px;
+            margin: 5px 14px;
+            border: 1px solid grey;
+            border-radius: 13px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: rgb(100, 93, 75);
+            color: white;
+        }
+
+        .container {
+            padding: 68px 69px;
+            margin-top: 80px;
+            margin-left: 150px;
+            width: 30%;
+            /*
+            border: 3px solid white;
+            border-radius: 40px;
+            background-color: whitesmoke;
+            */
+        }
+
+        .form-group input {
+            text-align: center;
+            display: block;
+            width: 326px;
+            padding: 6px;
+            border: 2px solid black;
+            margin: 10px auto;
+            border-radius: 5px;
+            background-color: wheat;
+
+
+        }
+
+        input::placeholder {
+            color: black;
+        }
+
+        .container h2 {
+            text-align: center;
+        }
+
+        .container button {
+            display: block;
+            width: 23%;
+            margin: auto;
+            margin-top: 20px;
+        }
+
+        .navelement {
+
+            margin-left: 800px;
+
+        }
+
+        #pname {
+            font-size: 30px;
+            padding-left: 20px;
+            color: wheat;
+            text-decoration: none;
+            font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .hname,
+        .navelement {
+
+            display: inline-block;
+        }
+
+        #log {
+            border: 2px solid wheat;
+            border-radius: 10px;
+            background-color: wheat;
+
+        }
+
+        #logi {
+            color: black;
+        }
+
+        h2 {
+            font-size: 40px;
+            margin-bottom: 30px;
+            color: rgb(57, 52, 41);
+            font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+
+        #signuplink {
+
+            color: black;
+            margin-left: 10px;
+
+        }
+
+        #signup {
+            text-align: center;
+            margin-top: 15px;
+
+        }
+    </style>
+</head>
+
+<body class="bgimage">
+
+     {{#if message}}
+    <script>
+        alert("{{message}}");
+    </script>
+    {{/if}}
+
+
+    <header class="header">
+        <div class="left">
+            <img src="https://i.pinimg.com/236x/c5/21/8b/c5218b92c1887824b881f35457221c92.jpg">
+        </div>
+        <div class="mid">
+            <div class="hname">
+                <ul class="name">
+
+                    <li id="pname">Beauty Connector</li>
+                </ul>
+            </div>
+             <div class="navelement">
+                <ul class="navbar">
+                    <li><a href="/">Home</a></li>                 
+                    <li><a href="/login">Login</a></li>
+                    <li><a href="/register">SignUp</a></li>
+                    
+                </ul>
+            </div>
+
+            </ul>
+        </div>
+
+    </header>
+    <div class="container">
+        <h2>Log in</h2>
+        <form action="/login" method="post">
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Enter your Email-id" >
+            </div>
+            <div class="form-group">
+                <input type="password" name="password" placeholder="Enter your password">
+            </div>
+            <button class="btn">login</button>
+            <div id="signup">Have an Account?
+                <a href="/register" id="signuplink">Sign Up</a>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>

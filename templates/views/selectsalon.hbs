@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Select</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Mulish&family=PT+Serif:ital@1&display=swap"
+        rel="stylesheet">
+  
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+            padding: 0px;
+            font-family: 'PT Serif', serif, Verdana, Geneva, Tahoma, sans-serif;
+        }
+       body {
+
+     
+        background-color: azure;
+        height: 100vh;
+        background-size: cover;
+
+    }
+
+        .left {
+            display: inline-block;
+            position: absolute;
+        }
+
+        .left img {
+            margin-top: 527px;
+            margin-left: 4px;
+            width: 150px;
+            filter: invert(100%);
+        }
+
+        .mid {
+            display: block;
+            height: 70px;
+            padding-top: 15px;
+            background-color: rgb(57, 52, 41);
+        }
+
+        .navbar {
+            display: inline-block;
+        }
+
+        .navbar li {
+            display: inline-block;
+            font-size: 22px;
+        }
+
+        .navbar li a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 21px;
+
+        }
+
+        .navbar li a:hover,
+        .navbar li a.active {
+            text-decoration: none;
+            color: grey;
+        }
+
+
+
+        .btn {
+            background-color: rgb(57, 52, 41);
+            color: white;
+
+            padding: 6px 6px;
+            margin: 5px 14px;
+            border: 1px solid grey;
+            border-radius: 13px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: rgb(100, 93, 75);
+            color: white;
+        }
+
+
+
+        .navelement {
+
+            margin-left: 420px;
+
+        }
+
+        #pname {
+            font-size: 30px;
+            padding-left: 20px;
+            color: wheat;
+            text-decoration: none;
+            font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .hname,
+        .navelement {
+
+            display: inline-block;
+        }
+
+        #log {
+            border: 2px solid wheat;
+            border-radius: 10px;
+            background-color: wheat;
+
+        }
+
+        #logi {
+            color: black;
+        }
+
+
+
+        h2 {
+            font-size: 40px;
+            margin-bottom: 30px;
+            color: rgb(57, 52, 41);
+            font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+
+        .salon-list {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .salon-item {
+            display: flex;
+            align-items: center;
+            background-color: rgb(228, 216, 192);
+            padding: 20px;
+            margin-bottom: 10px;
+            width: 80%;
+            border: 1px solid rgb(57, 52, 41);
+            border-radius: 10px;
+        }
+
+        .salon-item img {
+            width: 50px;
+            height: 50px;
+            margin-right: 20px;
+        }
+
+        .salon-name {
+            flex-grow: 1;
+            font-size: 1.2em;
+        }
+
+        .view-details,
+        .appointment {
+            background-color: white;
+            border: 2px solid rgb(57, 52, 41);
+            color: rgb(57, 52, 41);
+            padding: 10px 20px;
+            margin-left: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .view-details:hover,
+        .appointment:hover {
+            background-color: rgb(57, 52, 41);
+            color: white;
+        }
+
+       
+        .salon-location {
+             margin-right: 70px;
+            margin-top: 5px;
+            font-size: 0.9em;
+            color: rgb(57, 52, 41);        
+        }
+
+     
+    </style>
+</head>
+
+<body class="bgimage">
+
+    <header class="header">
+
+        <div class="mid">
+            <div class="hname">
+                <ul class="name">
+
+                    <li id="pname">Beauty Connector</li>
+                </ul>
+            </div>
+            <div class="navelement">
+                <ul class="navbar">
+                    <li ><a href="/" >Home</a></li>
+                    <li><a href="/appointment">Book now</a></li>
+                    <li id="log"><a href="/services" id="logi">Services</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/logout">Logout</a></li>
+                    <li><a href="/addsalon">Add Salon</a></li>
+            </div>
+
+            </ul>
+        </div>
+        <div class="salon-list">
+            {{#each salons}}
+            <div class="salon-item">
+              
+                <span class="salon-name">{{this.name}}</span>
+                <i class='fas fa-map-marker-alt' style='font-size:24px'></i>
+
+                <span class="salon-location">  Location : {{this.area}}, {{this.city}}</span>
+
+              <button class="view-details" onclick="location.href='/prices?id={{this._id}}'">View Details</button>
+
+               
+                <button class="appointment" onclick="location.href='/appointment'">Appointment</button>
+            </div>
+            {{/each}}
+        </div>
+
+
+    </header>
+
+
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "nodejs-project",
+  "version": "1.0.0",
+  "description": "My BeautyConnecter Project",
+  "main": "index.js",
+ "scripts": {
+  "start": "nodemon app.js"
+},
+
+  "author": "Sakshi Patel",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "hbs": "^4.2.0",
+    "mongoose": "^8.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

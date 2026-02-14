@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Salon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Mulish&family=PT+Serif:ital@1&display=swap"
+        rel="stylesheet">
+    <style>
+        
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+            padding: 0px;
+            font-family: 'PT Serif', serif, Verdana, Geneva, Tahoma, sans-serif;
+        }
+        
+
+        .left {
+            display: inline-block;
+            position: absolute;
+        }
+
+        .left img {
+            margin-top: 527px;
+            margin-left: 4px;
+            width: 150px;
+            filter: invert(100%);
+        }
+
+        .mid {
+            display: block;
+            height: 70px;
+            padding-top: 15px;
+            background-color: rgb(57, 52, 41);
+        }
+
+        .right {
+            position: absolute;
+            right: 34px;
+            top: 20px;
+            display: inline-block;
+            margin-top: 600px;
+        }
+
+        .navbar {
+            display: inline-block;
+        }
+
+        .navbar li {
+            display: inline-block;
+            font-size: 22px;
+        }
+
+        .navbar li a {
+            color: wheat;
+            text-decoration: none;
+            padding: 12px 21px;
+        }
+
+        .navbar li a:hover,
+        .navbar li a.active {
+            text-decoration: none;
+            color: grey;
+        }
+
+        #pname {
+            font-size: 30px;
+            padding-left: 20px;
+            color: wheat;
+            text-decoration: none;
+            font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .hname,
+        .navelement {
+            display: inline-block;
+        }
+
+        .navelement {
+            margin-left: 420px;
+        }
+
+       
+
+        input::placeholder {
+            color: black;
+        }
+
+        h1 {
+            color: rgb(57, 52, 41);
+            font-size: 42px;
+            font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+        }
+      
+/*
+        
+
+      .container {
+            margin: auto;
+          
+        } 
+
+        .formbox {
+            margin-top: 30px;
+            padding-left: 70px;
+            padding-right: 20px; 
+            display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;  
+        } */
+
+
+        button {
+            width: 120px;
+            height: 30px;
+            color: white;
+            background-color: rgb(69, 64, 51);
+            border: 2px solid rgb(70, 64, 52);
+            border-radius: 8px;
+            margin-left: 530px;
+        }
+
+        .right {
+            background-color: rgb(57, 52, 41);
+            height: 40px;
+            width: 110px;
+            text-align: center;
+            border: 2px solid rgb(57, 52, 41);
+            border-radius: 30px;
+            padding: 8px;
+        }
+
+        .right a {
+            color: wheat;
+            text-decoration: none;
+        }
+
+        .right a:hover {
+            color: grey;
+        }
+
+       
+        .container {
+            width: 80%;
+            margin: auto;
+            margin-top: 20px;
+        }
+        .form-section {
+            border: 1.4px solid rgb(124, 115, 92);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            background-color: whitesmoke;
+            
+        }
+        h2 {
+            border-bottom: 1.4px solid rgb(124, 115, 92) ;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1.4px solid rgb(124, 115, 92)
+            border-radius: 5px;
+        }
+        .service-price-group {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .service-price-group .form-group {
+            flex-basis: 48%;
+        }
+        input,
+        select {
+            width: 350px;
+            height: 40px;
+            margin-bottom: 15px; 
+            border: 1.4px solid rgb(124, 115, 92);
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body class="bgimage">
+      {{#if message}}
+    <script>
+        alert("{{message}}");
+    </script>
+    {{/if}}
+    <header class="header">
+        
+        <div class="mid">
+            <div class="hname">
+                <ul class="name">
+                    <li id="pname">Beauty Connector</li>
+                </ul>
+            </div>
+            <div class="navelement">
+                <ul class="navbar">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/appointment">Book now</a></li>
+                    <li><a href="/services">Services</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/logout">Logout</a></li>
+                     <li><a href="/addsalon">Add Salon</a></li>
+                   
+                    
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+          <div class="form-section">
+            <h2>Salon Details</h2>
+            <div class="form-group">
+                <input type="text" id="salonName" name="salonName" placeholder="Enter Salon Name">
+            </div>
+            <div class="form-group">
+                <input type="text" id="area" name="area" placeholder="Enter the Area">
+            </div>
+            <div class="form-group">
+                <input type="text" id="city" name="city" placeholder="Enter the City">
+            </div>
+        </div>
+              <div class="form-section">
+            <h2>Service Price Details</h2>
+            <div class="service-price-group">
+                <div class="formgroup">
+                    <input type="text" name="Eyebrow" id="Eyebrow" placeholder="Eyebrow Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Haircut" id="Haircut" placeholder="Haircut Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Facial" id="Facial" placeholder="Facial Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Hair_Spa" id="Hair_Spa" placeholder="Hair Spa Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Bridal_makeup" id="Bridal_makeup" placeholder="Bridal Makeup Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Manicure" id="Manicure" placeholder="Manicure Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Body_scrub" id="Body_scrub" placeholder="Body Scrub Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Waxing" id="Waxing" placeholder="Waxing Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Skin_Treatment" id="Skin_Treatment" placeholder="Skin Treatment Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Eyelash_Extensions" id="Eyelash_Extensions" placeholder="Eyelash Extensions Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Eyebrow_Shaping" id="Eyebrow_Shaping" placeholder="Eyebrow Shaping Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Bridal_Hair" id="Bridal_Hair" placeholder="Bridal Hair Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Hair_colour" id="Hair_colour" placeholder="Hair Colour Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Hair_extension" id="Hair_extension" placeholder="Hair Extension Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Pedicure" id="Pedicure" placeholder="Pedicure Price" required>
+                </div>
+                
+              
+                <div class="formgroup">
+                    <input type="text" name="Medicure" id="Medicure" placeholder="Medicure Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Perms" id="Perms" placeholder="Perms Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Hair_Treatment" id="Hair_Treatment" placeholder="Hair Treatment Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Massage_Therapy" id="Massage_Therapy" placeholder="Massage Therapy Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Deep_Cleansing_Facial" id="Deep_Cleansing_Facial" placeholder="Deep Cleansing Facial Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Nail_Art" id="Nail_Art" placeholder="Nail Art Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Blowout" id="Blowout" placeholder="Blowout Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Threading" id="Threading" placeholder="Threading Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Lash_Lift" id="Lash_Lift" placeholder="Lash Lift Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Keratin_Treatment" id="Keratin_Treatment" placeholder="Keratin Treatment Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Balayage" id="Balayage" placeholder="Balayage Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Acrylic_Nails" id="Acrylic_Nails" placeholder="Acrylic Nails Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Body_Massage" id="Body_Massage" placeholder="Body Massage Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Aromatherapy" id="Aromatherapy" placeholder="Aromatherapy Price" required>
+                </div>
+                <div class="formgroup">
+                    <input type="text" name="Hot_Stone_Massage" id="Hot_Stone_Massage" placeholder="Hot Stone Massage Price" required>
+                </div>
+                
+                </div>
+                <div class="formgroup" id="submitbtn">
+                    <button type="submit">Add Salon</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+
+</body>
+
+</html>

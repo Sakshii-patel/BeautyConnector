@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Mulish&family=PT+Serif:ital@1&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0px;
+        padding: 0px;
+        font-family: 'PT Serif', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    body {
+
+        background: url('/assets/k2.png');
+        background-repeat: no-repeat;
+        height: 100vh;
+        background-size: cover;
+
+    }
+
+    .left {
+        display: inline-block;
+        position: absolute;
+    }
+
+    .left img {
+        margin-top: 527px;
+        margin-left: 4px;
+        width: 150px;
+        filter: invert(100%);
+    }
+
+    .mid {
+        display: block;
+        height: 70px;
+        padding-top: 15px;
+        background-color: rgb(57, 52, 41);
+    }
+
+    .right {
+        position: absolute;
+        right: 34px;
+        top: 20px;
+        display: inline-block;
+        margin-top: 600px;
+    }
+
+    .navbar {
+        display: inline-block;
+    }
+
+    .navbar li {
+        display: inline-block;
+        font-size: 22px;
+    }
+
+    .navbar li a {
+        color: wheat;
+        text-decoration: none;
+        padding: 12px 21px;
+    }
+
+    .navbar li a:hover,
+    .navbar li a.active {
+        text-decoration: none;
+        color: grey;
+    }
+
+    #pname {
+        font-size: 30px;
+        padding-left: 20px;
+        color: wheat;
+        text-decoration: none;
+        font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .hname,
+    .navelement {
+        display: inline-block;
+    }
+
+    .navelement {
+        margin-left: 420px;
+    }
+
+
+    .container {
+        border: 2px solid snow;
+        background-color: white;
+        width: 640px;
+        height: 345px;
+        padding: 50px;
+        margin-top: 240px;
+        margin-left: 455px;
+
+    }
+
+    .images img {
+        height: 50px;
+        width: 50px;
+    }
+
+    .images {
+
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 70px;
+
+    }
+
+    h1 {
+        text-align: center;
+        font-family: 'Lemon', serif, Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 50px;
+    }
+
+    #log {
+        border: 2px solid wheat;
+        border-radius: 10px;
+        background-color: wheat;
+    }
+
+    #logi {
+        color: black;
+    }
+
+    #facebooklogo {
+        width: 63px;
+        height: 55px;
+    }
+
+    #linkedinlogo {
+        width: 55px;
+        height: 55px;
+    }
+    .right{
+        background-color: rgb(57, 52, 41);
+        height: 40px;
+        width: 110px;
+        text-align: center;
+        border: 2px solid rgb(57, 52, 41);
+        border-radius: 30px;
+        padding: 8px;
+
+    }
+    .right a{
+        color: wheat;
+        text-decoration: none;
+    }
+    .right a:hover{
+       color: grey;
+    }
+</style>
+
+<body>
+    <header class="header">
+        <div class="left">
+            <img src="https://i.pinimg.com/236x/c5/21/8b/c5218b92c1887824b881f35457221c92.jpg">
+        </div>
+        <div class="mid">
+            <div class="hname">
+                <ul class="name">
+                    <li id="pname">Beauty Connector</li>
+                </ul>
+            </div>
+            <div class="navelement">
+                <ul class="navbar">
+                    <li ><a href="/" >Home</a></li>
+                    <li><a href="/appointment">Book now</a></li>
+                    <li ><a href="/services" >Services</a></li>
+                    <li id="log"><a href="/about" id="logi">About</a></li>
+                    <li><a href="/logout">Logout</a></li>
+                    <li><a href="/addsalon">Add Salon</a></li>
+            </div>
+
+        </div>
+    </header>
+    <div class="container">
+        <h1>About Us</h1>
+        <div class="images">
+            <img src="/assets/insta.png" alt="#">
+            <img src="/assets/faceb.png" alt="" id="facebooklogo">
+            <img src="/assets/link.png" alt="" id="linkedinlogo">
+            <img src="/assets/twit.png" alt="">
+        </div>
+
+    </div>
+    <div class="right">
+        <a href="/contact">Contact Us</a>
+    </div>
+
+</body>
+
+</html>
